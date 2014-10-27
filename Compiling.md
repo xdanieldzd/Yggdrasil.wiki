@@ -10,5 +10,7 @@ For users interested in compiling Yggdrasil themselves, the following additional
 * Visual C# 2010 Express (or higher)
 * [Nini 1.1.0](http://nini.sourceforge.net/)
 * Windows API Code Pack 1.1.0
+* [MSBuild Community Tasks](http://github.com/loresoft/msbuildtasks)
+* [Git command-line client](http://git-scm.com/)
 
 Additionally, users may be required to fix the references to Nini and the Windows API Code Pack inside the solution, to point to the correct locations on their systems.
